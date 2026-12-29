@@ -1,5 +1,7 @@
 # Job Application Tracker (React)
 
+**Live demo:** https://ahmedabdelghany430.github.io/job-application-tracker/
+
 A small React app for keeping track of job applications: add each application you send, see how many are in each stage, and move them along as you hear back. Everything is saved in the browser, so the list is still there when you come back.
 
 ![Job Application Tracker](docs/screenshot.png)
@@ -63,6 +65,8 @@ Data flow is one way: `App` owns the state and the functions that change it, the
 ---
 
 # متتبع طلبات التقديم (React)
+
+**نسخة شغالة للتجربة:** https://ahmedabdelghany430.github.io/job-application-tracker/
 
 تطبيق صغير بـ React لمتابعة طلبات التقديم على الوظايف: تضيف كل طلب بتقدّمه، وتشوف كل مرحلة فيها كام طلب، وتنقل الطلب من مرحلة للتانية لما تيجي الردود. كل حاجة محفوظة في المتصفح، فالقائمة بتفضل موجودة لما ترجع تفتح التطبيق.
 
